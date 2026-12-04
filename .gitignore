@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+
+# Build artifacts
+x64/
+x86/
+Debug/
+Release/
+CPP2/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+*.tlog
+*.exe.recipe
+*.lastbuildstate
+
+# Runtime save file
+save.txt
